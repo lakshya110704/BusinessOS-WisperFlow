@@ -58,7 +58,7 @@ The app is plain HTML, CSS and ES modules in `public/`. Any static host works (t
 
 - **Netlify:** drag the `public/` folder onto https://app.netlify.com/drop, or connect this repo (`netlify.toml` sets publish to `public`, no build step).
 - **Vercel:** import this repo (`vercel.json` sets output to `public`, no build step).
-- **GitHub Pages:** Settings → Pages → deploy from a branch is root-only, so the quickest route is Netlify or Vercel above.
+- **GitHub Pages:** Pages can only serve the repo root or `/docs`, and the app lives in `public/`, so Netlify or Vercel above is quicker.
 
 ## Demo script (3 minutes)
 
