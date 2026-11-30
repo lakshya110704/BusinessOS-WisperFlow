@@ -33,7 +33,8 @@ It never guesses. Missing amount: *"Kitne rupaye?"*. Missing customer: *"Kis ko?
 Needs Node.js 18 or newer. No dependencies to download, no `.env`, no keys.
 
 ```bash
-cd hackathon/voice-prototype
+git clone https://github.com/lakshya110704/BusinessOS-WisperFlow.git
+cd BusinessOS-WisperFlow
 npm install      # nothing to install, kept so the usual command works
 npm start        # http://localhost:3000
 npm test         # 31 tests (28 parser sentences/cases + 3 ledger)
@@ -55,9 +56,9 @@ With a key, the server offers `/api/parse`. The app still parses everything with
 
 The app is plain HTML, CSS and ES modules in `public/`. Any static host works (the optional LLM is simply off there).
 
-- **Netlify:** drag the `public/` folder onto https://app.netlify.com/drop, or connect the repo with base directory `hackathon/voice-prototype` (`netlify.toml` sets publish to `public`).
-- **Vercel:** import the repo, set Root Directory to `hackathon/voice-prototype` (`vercel.json` sets output to `public`).
-- **GitHub Pages:** copy `public/` to a repo's root or `/docs` and enable Pages.
+- **Netlify:** drag the `public/` folder onto https://app.netlify.com/drop, or connect this repo (`netlify.toml` sets publish to `public`, no build step).
+- **Vercel:** import this repo (`vercel.json` sets output to `public`, no build step).
+- **GitHub Pages:** Settings → Pages → deploy from a branch is root-only, so the quickest route is Netlify or Vercel above.
 
 ## Demo script (3 minutes)
 
