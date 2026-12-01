@@ -4,6 +4,8 @@
 
 Hackathon prototype, one core flow, built to work end to end with **no API key and no setup**.
 
+**▶ Try it live: https://lakshya110704.github.io/BusinessOS-WisperFlow/** (open in Chrome and allow the mic).
+
 ---
 
 ## The problem
@@ -70,7 +72,7 @@ The app is plain HTML, CSS and ES modules in `public/`. Any static host works (t
 
 - **Netlify:** drag the `public/` folder onto https://app.netlify.com/drop, or connect this repo (`netlify.toml` sets publish to `public`, no build step).
 - **Vercel:** import this repo (`vercel.json` sets output to `public`, no build step).
-- **GitHub Pages:** Pages can only serve the repo root or `/docs`, and the app lives in `public/`, so Netlify or Vercel above is quicker.
+- **GitHub Pages (the live link above):** served from the `gh-pages` branch, which holds a copy of `public/` at its root. To update it after changing `public/`, copy the files onto `gh-pages` and push.
 
 ## Demo script (3 minutes)
 
