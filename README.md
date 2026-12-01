@@ -44,6 +44,18 @@ Open **http://localhost:3000 in Chrome**. The mic works on `localhost` and on an
 
 Port taken? `PORT=3010 npm start`.
 
+### Run with Docker (one command)
+
+No Node needed, only Docker. No keys and no `.env` file needed.
+
+```bash
+git clone https://github.com/lakshya110704/BusinessOS-WisperFlow.git
+cd BusinessOS-WisperFlow
+docker compose up --build    # http://localhost:3000
+```
+
+Open **http://localhost:3000 in Chrome** (the mic needs `localhost` or `https`). Stop with `Ctrl+C`, or `docker compose down` if you ran it with `-d`. Port 3000 taken? `PORT=3010 docker compose up --build` and open http://localhost:3010. Optional settings are listed in `.env.example`; the app runs fine without them.
+
 ### Optional: better extraction with an LLM
 
 ```bash

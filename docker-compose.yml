@@ -1,0 +1,12 @@
+services:
+  voice-khata:
+    build: .
+    image: businessos-voice-khata
+    ports:
+      # Open http://localhost:3000 in Chrome. The mic only works on localhost or https.
+      - "${PORT:-3000}:3000"
+    environment:
+      # Optional. Leave unset to run fully offline with the rule-based parser.
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      ANTHROPIC_MODEL: ${ANTHROPIC_MODEL:-}
+    restart: unless-stopped
