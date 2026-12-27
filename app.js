@@ -1,4 +1,4 @@
-// BusinessOS Voice — app flow: listen -> parse -> cards -> read back -> haan/nahi -> save.
+// BusinessOS — app flow: listen -> parse -> cards -> read back -> haan/nahi -> save.
 import { parseUtterance, parseYesNo, parseAnswer, readback, questionFor, sanitizeEntries, computeMissing, fmt } from './parser.js';
 import { createLedger } from './ledger.js';
 import { createSpeech } from './speech.js';

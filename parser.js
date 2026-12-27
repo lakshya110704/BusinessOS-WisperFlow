@@ -1,4 +1,4 @@
-// BusinessOS Voice — rule-based Hindi/Hinglish parser.
+// BusinessOS — rule-based Hindi/Hinglish parser.
 // Runs in the browser and in Node (tests). No dependencies, no API key.
 //
 // Pipeline: transliterate Devanagari -> normalise -> split into segments ->
