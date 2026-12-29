@@ -1,7 +1,7 @@
 services:
-  voice-khata:
+  businessos:
     build: .
-    image: businessos-voice-khata
+    image: businessos-demo
     ports:
       # Open http://localhost:3000 in Chrome. The mic only works on localhost or https.
       - "${PORT:-3000}:3000"

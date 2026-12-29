@@ -1,4 +1,4 @@
-// BusinessOS Voice — browser speech in/out. Web Speech API only, no keys.
+// BusinessOS — browser speech in/out. Web Speech API only, no keys.
 // Recognition: SpeechRecognition (Chrome sends audio to Google, so it needs internet).
 // Speaking: speechSynthesis with a hi-IN voice when the device has one.
 

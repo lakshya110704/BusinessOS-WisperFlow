@@ -1,4 +1,4 @@
-# BusinessOS Voice Khata: pitch notes
+# BusinessOS: pitch notes
 
 ## Problem
 - India has 1 crore+ kirana stores; most run udhaar (credit) for regular customers.

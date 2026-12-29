@@ -1,4 +1,4 @@
-// BusinessOS Voice — tiny zero-dependency server.
+// BusinessOS — tiny zero-dependency server.
 // Serves ./public. If ANTHROPIC_API_KEY is set, also offers POST /api/parse for
 // better extraction. Without a key the app is 100% rule-based in the browser.
 import http from 'node:http';
@@ -72,6 +72,6 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`BusinessOS Voice running at http://localhost:${PORT}`);
+  console.log(`BusinessOS running at http://localhost:${PORT}`);
   console.log(API_KEY ? `LLM extraction ON (${MODEL}), rule-based fallback always on.` : 'No API key: rule-based parser only (this is fine).');
 });

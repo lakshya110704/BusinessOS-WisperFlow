@@ -1,4 +1,4 @@
-# BusinessOS Voice Khata: zero-dependency Node app, so the image is just Node + the source.
+# BusinessOS: zero-dependency Node app, so the image is just Node + the source.
 FROM node:20-alpine
 
 ENV NODE_ENV=production \

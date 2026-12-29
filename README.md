@@ -1,4 +1,4 @@
-# BusinessOS Voice Khata
+# BusinessOS
 
 **Bol kar khata likhiye.** A voice-first udhaar (credit) and sales ledger for Indian shopkeepers. Tap one big button, speak in Hindi or Hinglish, hear it read back, say "haan", done.
 

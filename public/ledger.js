@@ -1,4 +1,4 @@
-// BusinessOS Voice — the khata (ledger). Stored in localStorage, nothing leaves the phone.
+// BusinessOS — the khata (ledger). Stored in localStorage, nothing leaves the phone.
 import { fmt } from './parser.js';
 
 const STORE_KEY = 'bos-voice-v1';
